@@ -1,6 +1,5 @@
-Esta es la wiki de corebiz
-[Preguntas Frecuentes](/preguntas-frecuentes)
-Aqui se pueden documentar errores y soluciones.
+# Preguntas Frecuentes
+[Preguntas Frecuentes](https://github.com/alberto-casuso/corebiz-wiki/wiki/Preguntas-Frecuentes)
 
 # Enlaces Útiles
 
