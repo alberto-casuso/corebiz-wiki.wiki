@@ -16,6 +16,7 @@
 * [Vtex Learning Path](https://learn.vtex.com/page/learning-path-lang-en)
 * [Modern Javascript](https://javascript.info/)
 * [Getting Started JSON Schema](https://json-schema.org/learn/getting-started-step-by-step)
+* [Crear Clientes en Backend Vtex](https://www.notion.so/How-to-use-and-create-Clients-on-VTEX-IO-1dbd20c928c642d0ba059d5efbe7874b)
 ## Guías y cheatsheets
 * [De jQuery a Javascript Nativo](https://tobiasahlin.com/blog/move-from-jquery-to-vanilla-javascript/#selecting-elements)
 * [You might not need jQuery](http://youmightnotneedjquery.com/)
