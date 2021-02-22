@@ -1,5 +1,5 @@
 Esta es la wiki de corebiz
-
+[Preguntas Frecuentes](/preguntas-frecuentes)
 Aqui se pueden documentar errores y soluciones.
 
 # Enlaces Útiles
