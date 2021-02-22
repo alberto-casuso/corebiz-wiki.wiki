@@ -1,5 +1,6 @@
 # Índice
 [Preguntas Frecuentes](https://github.com/alberto-casuso/corebiz-wiki/wiki/Preguntas-Frecuentes)
+
 [Enlaces útiles](https://github.com/alberto-casuso/corebiz-wiki/wiki#enlaces-%C3%9Atiles)
 
 
